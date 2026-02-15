@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Biseccion-NewtonRaphson-Padi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
